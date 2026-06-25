@@ -54,6 +54,12 @@ const Icons = {
       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
     </svg>
   ),
+  LinkedIn: () => (
+    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect x="1.5" y="1.5" width="21" height="21" rx="4" fill="#0A66C2"/>
+      <path fill="#FFFFFF" d="M6.2 9.2h2.5v8.2H6.2V9.2Zm1.25-4c.8 0 1.45.65 1.45 1.45 0 .8-.65 1.45-1.45 1.45S6 7.45 6 6.65c0-.8.65-1.45 1.45-1.45Zm3.3 4H13v1.12h.03c.35-.66 1.18-1.35 2.43-1.35 2.6 0 3.08 1.71 3.08 3.94v4.51h-2.5v-4c0-.95-.02-2.18-1.33-2.18-1.33 0-1.53 1.04-1.53 2.1v4.08H10.7V9.2Z"/>
+    </svg>
+  ),
   Menu: () => (
     <svg style={{width: '24px', height: '24px'}} fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h16M4 18h16"></path>
@@ -370,13 +376,13 @@ export default function App() {
                 Available for Freelance Projects
               </div>
               <h1 className="hero-title">
-                Hi, I'm <span>GM.KAVIN</span>
+                Hi, I&apos;m <span>GM.KAVIN</span>
               </h1>
               <h2 className="hero-subtitle">
-                Video Editor & Graphic Designer
+                Professional Video Editor and Film Editor
               </h2>
               <p className="hero-tagline">
-                Creative Video Editor and Graphic Designer with professional experience. Passionate about creating quality visual content, following trending styles, and bringing design concepts to life.
+                Professional Video Editor and Film Editor with experience creating short films, trailers, reels, interviews, promotional videos, and social media content through cinematic storytelling.
               </p>
               
               <div className="hero-meta">
@@ -394,9 +400,16 @@ export default function App() {
                 </div>
               </div>
 
+              <div className="hero-stats">
+                <div className="hero-stat">
+                  <strong>2+</strong>
+                  <span>Years Experience</span>
+                </div>
+              </div>
+
               <div className="hero-ctas">
                 <button onClick={() => navigateToSection('portfolio')} className="btn btn-primary">
-                  View Portfolio
+                  View Showreel
                 </button>
                 <button onClick={() => navigateToSection('contact')} className="btn btn-secondary">
                   Let's Discuss
@@ -875,13 +888,16 @@ export default function App() {
       <footer className="footer">
         <div className="footer-container">
           <div className="footer-copy">
-            &copy; {new Date().getFullYear()} GM.KAVIN. All Rights Reserved.
+            <span>Kavin</span>
+            <span>+91 84380 88819</span>
+            <span>&copy; {new Date().getFullYear()}</span>
           </div>
           <div className="footer-links">
-            <a href="#about" onClick={(e) => { e.preventDefault(); navigateToSection('about'); }}>About</a>
-            <a href="#skills" onClick={(e) => { e.preventDefault(); navigateToSection('skills'); }}>Skills</a>
-            <a href="#experience" onClick={(e) => { e.preventDefault(); navigateToSection('experience'); }}>Experience</a>
-            <a href="#portfolio" onClick={(e) => { e.preventDefault(); navigateToSection('portfolio'); }}>Portfolio</a>
+            <span className="footer-developed-by">Developed by</span>
+            <a href="https://www.linkedin.com/in/sedhuramank8" target="_blank" rel="noreferrer" aria-label="LinkedIn Sedhuraman">
+              <Icons.LinkedIn />
+              <span>Sedhuraman</span>
+            </a>
           </div>
         </div>
       </footer>
