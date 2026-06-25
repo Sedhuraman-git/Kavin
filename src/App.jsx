@@ -133,108 +133,107 @@ const SoftwareIcons = {
   )
 };
 
-// Portfolio Projects data
+// Portfolio projects use real work samples stored in public/portfolio.
 const PROJECTS = [
   {
     id: 1,
-    title: "Vibrant Jewelry Promo Video",
-    category: "video",
-    tag: "Video Editing",
-    desc: "Dynamic commercial advertisement matching Silver Palace Coimbatore styling guidelines.",
-    color: "#c084fc",
-    svg: () => (
-      <svg width="100%" height="100%" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect width="300" height="200" fill="#111827"/>
-        <circle cx="150" cy="100" r="60" stroke="#c084fc" strokeWidth="2" strokeDasharray="5 5"/>
-        <polygon points="135,80 175,100 135,120" fill="#c084fc"/>
-        <text x="150" y="180" fill="#9ca3af" fontSize="12" textAnchor="middle" fontFamily="sans-serif">Silver Palace Commercial</text>
-      </svg>
-    )
+    title: "Silver Palace Shopping Bag Design",
+    category: "graphic",
+    tag: "Packaging Design",
+    desc: "Bilingual Silver Palace carry-bag layout with storefront visual, category side panels, and retail contact details.",
+    color: "#0f5ca8",
+    type: "image",
+    src: "/portfolio/silver-palace-bags.jpeg"
   },
   {
     id: 2,
-    title: "Creative Agency Instagram Post",
+    title: "Jewellery Banner Collection",
     category: "graphic",
-    tag: "Graphic Design",
-    desc: "Modern banner design for social media platforms utilizing high contrast visual styling.",
-    color: "#22d3ee",
-    svg: () => (
-      <svg width="100%" height="100%" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect width="300" height="200" fill="#0f172a"/>
-        <rect x="30" y="30" width="240" height="140" rx="10" stroke="#22d3ee" strokeWidth="2" fill="#1e293b" fillOpacity="0.5"/>
-        <line x1="50" y1="60" x2="250" y2="60" stroke="#22d3ee" strokeWidth="1"/>
-        <circle cx="70" cy="110" r="15" fill="#c084fc"/>
-        <circle cx="230" cy="110" r="20" fill="#22d3ee" fillOpacity="0.8"/>
-        <text x="150" y="115" fill="#f8fafc" fontSize="14" fontWeight="bold" textAnchor="middle" fontFamily="sans-serif">PROMOTIONAL BANNER</text>
-      </svg>
-    )
+    tag: "Banner Design",
+    desc: "Premium web and social banners for silver jewellery, corporate gifts, men's collection, and digital silver promotions.",
+    color: "#0f5ca8",
+    type: "image",
+    src: "/portfolio/jewellery-banners.jpeg"
   },
   {
     id: 3,
-    title: "Trendy Clothing Brand Reel",
-    category: "video",
-    tag: "Video Editing",
-    desc: "Short-form content created for Instagram engagement following trending social media audio and cuts.",
-    color: "#c084fc",
-    svg: () => (
-      <svg width="100%" height="100%" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect width="300" height="200" fill="#1e1b4b"/>
-        <path d="M120 50 L180 50 L180 150 L120 150 Z" fill="#312e81" stroke="#22d3ee" strokeWidth="2"/>
-        <polygon points="145,90 165,100 145,110" fill="#22d3ee"/>
-        <text x="150" y="180" fill="#94a3b8" fontSize="12" textAnchor="middle" fontFamily="sans-serif">Short-form Reels / 9:16 Format</text>
-      </svg>
-    )
+    title: "Product Retouching Composites",
+    category: "graphic",
+    tag: "Product Editing",
+    desc: "Before-and-after product edits for jewellery and accessories, including model compositing and polished product presentation.",
+    color: "#0f5ca8",
+    type: "image",
+    src: "/portfolio/product-retouching.jpeg"
   },
   {
     id: 4,
-    title: "Logo Reveal Motion Intro",
-    category: "motion",
-    tag: "Motion Graphics",
-    desc: "Sleek and clean logo animation made in Adobe After Effects with custom ease curves.",
-    color: "#a855f7",
-    svg: () => (
-      <svg width="100%" height="100%" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect width="300" height="200" fill="#18003c"/>
-        <path d="M50 100 Q150 20 250 100 T150 180 Z" stroke="#a855f7" strokeWidth="3" fill="none"/>
-        <circle cx="150" cy="100" r="10" fill="#22d3ee"/>
-        <text x="150" y="180" fill="#c084fc" fontSize="12" textAnchor="middle" fontFamily="sans-serif">Kinetic Logo Animation</text>
-      </svg>
-    )
+    title: "Print Poster Campaigns",
+    category: "graphic",
+    tag: "Poster Design",
+    desc: "Real-estate, kids event, and silver app posters designed for promotional campaigns and local advertising.",
+    color: "#0f5ca8",
+    type: "image",
+    src: "/portfolio/poster-campaigns.jpeg"
   },
   {
     id: 5,
-    title: "Visual Poster Campaign Design",
+    title: "Baby Event Bottle Label",
     category: "graphic",
-    tag: "Graphic Design",
-    desc: "A bold event poster design for offline advertising created in Adobe Photoshop.",
-    color: "#22d3ee",
-    svg: () => (
-      <svg width="100%" height="100%" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect width="300" height="200" fill="#022c22"/>
-        <rect x="50" y="20" width="200" height="160" rx="8" fill="#064e3b" stroke="#34d399" strokeWidth="2"/>
-        <text x="150" y="70" fill="#34d399" fontSize="24" fontWeight="bold" textAnchor="middle" fontFamily="sans-serif">EVENT</text>
-        <text x="150" y="100" fill="#f8fafc" fontSize="12" textAnchor="middle" fontFamily="sans-serif">FLYER DESIGN</text>
-        <line x1="80" y1="130" x2="220" y2="130" stroke="#f8fafc" strokeWidth="2"/>
-      </svg>
-    )
+    tag: "Label Design",
+    desc: "Soft welcome label design with front, back, and wraparound mockups for a baby arrival celebration.",
+    color: "#0f5ca8",
+    type: "image",
+    src: "/portfolio/baby-bottle-label.jpeg"
   },
   {
     id: 6,
-    title: "Social Explainer Animation Video",
+    title: "Promotional Video Edit 01",
+    category: "video",
+    tag: "Video Editing",
+    desc: "Short-form promotional edit prepared for brand and social media presentation.",
+    color: "#dc2626",
+    type: "video",
+    src: "/portfolio/video-edit-01.mp4"
+  },
+  {
+    id: 7,
+    title: "Promotional Video Edit 02",
+    category: "video",
+    tag: "Video Editing",
+    desc: "Client-facing video edit with pacing, transitions, and social-ready framing.",
+    color: "#dc2626",
+    type: "video",
+    src: "/portfolio/video-edit-02.mp4"
+  },
+  {
+    id: 8,
+    title: "Promotional Video Edit 03",
+    category: "video",
+    tag: "Video Editing",
+    desc: "Edited reel-style work sample focused on clean timing and product-led visuals.",
+    color: "#dc2626",
+    type: "video",
+    src: "/portfolio/video-edit-03.mp4"
+  },
+  {
+    id: 9,
+    title: "Motion Promo Video",
     category: "motion",
     tag: "Motion Graphics",
-    desc: "Vector animations and kinetic typography edited in Premiere and After Effects.",
-    color: "#a855f7",
-    svg: () => (
-      <svg width="100%" height="100%" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect width="300" height="200" fill="#0c0a09"/>
-        <rect x="40" y="60" width="80" height="80" rx="4" fill="#a855f7" fillOpacity="0.4" stroke="#a855f7" strokeWidth="2"/>
-        <rect x="180" y="60" width="80" height="80" rx="4" fill="#22d3ee" fillOpacity="0.4" stroke="#22d3ee" strokeWidth="2"/>
-        <path d="M130 100 H170" stroke="#f8fafc" strokeWidth="3" strokeLinecap="round"/>
-        <polygon points="160,95 175,100 160,105" fill="#f8fafc"/>
-        <text x="150" y="175" fill="#78716c" fontSize="12" textAnchor="middle" fontFamily="sans-serif">Corporate Explainer</text>
-      </svg>
-    )
+    desc: "Motion-led promo sample combining edited visuals with animated presentation elements.",
+    color: "#7c3aed",
+    type: "video",
+    src: "/portfolio/video-edit-04.mp4"
+  },
+  {
+    id: 10,
+    title: "Social Media Video Cut",
+    category: "video",
+    tag: "Video Editing",
+    desc: "Compact social media edit made for quick viewing and campaign sharing.",
+    color: "#dc2626",
+    type: "video",
+    src: "/portfolio/video-edit-05.mp4"
   }
 ];
 
@@ -247,6 +246,7 @@ export default function App() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [portfolioFilter, setPortfolioFilter] = useState('all');
   const [scrollTopVisible, setScrollTopVisible] = useState(false);
+  const [selectedProject, setSelectedProject] = useState(null);
   
   // Contact Form States
   const [formData, setFormData] = useState({ name: '', email: '', subject: '', message: '' });
@@ -302,7 +302,7 @@ export default function App() {
         } else {
           setFormStatus({ type: 'error', message: result.message || 'Form submission failed. Please try again.' });
         }
-      } catch (err) {
+      } catch {
         setFormStatus({ type: 'error', message: 'Network error. Please email directly at gkavin2003@gmail.com' });
       }
     } else {
@@ -627,7 +627,7 @@ export default function App() {
           <div className="section-header">
             <span className="section-subtitle">Work Gallery</span>
             <h2 className="section-title">Creative Portfolio</h2>
-            <p className="section-desc">An interactive preview of mock designs and video editing layouts representing my work quality.</p>
+            <p className="section-desc">A curated selection of my real graphic design, packaging, product editing, motion, and video editing work.</p>
           </div>
 
           {/* Filters */}
@@ -660,26 +660,43 @@ export default function App() {
 
           {/* Grid */}
           <div className="portfolio-grid">
-            {filteredProjects.map((project) => {
-              const ProjectSvg = project.svg;
-              return (
-                <div key={project.id} className="portfolio-card">
-                  <div className="portfolio-img-wrapper">
-                    <ProjectSvg />
-                    <div className="portfolio-overlay">
-                      <button className="portfolio-btn" aria-label="View Project Details">
-                        <Icons.Eye />
-                      </button>
-                    </div>
+            {filteredProjects.map((project) => (
+              <div key={project.id} className="portfolio-card">
+                <div className={`portfolio-img-wrapper ${project.type === 'video' ? 'video-preview' : ''}`}>
+                  {project.type === 'video' ? (
+                    <video
+                      src={project.src}
+                      muted
+                      loop
+                      playsInline
+                      preload="metadata"
+                      onMouseEnter={(e) => e.currentTarget.play()}
+                      onMouseLeave={(e) => {
+                        e.currentTarget.pause();
+                        e.currentTarget.currentTime = 0;
+                      }}
+                    />
+                  ) : (
+                    <img src={project.src} alt={project.title} loading="lazy" />
+                  )}
+                  <div className="portfolio-overlay">
+                    <button
+                      className="portfolio-btn"
+                      aria-label={`View ${project.title}`}
+                      onClick={() => setSelectedProject(project)}
+                    >
+                      <Icons.Eye />
+                    </button>
                   </div>
-                  <div className="portfolio-info">
-                    <span className="portfolio-tag" style={{ color: project.color }}>{project.tag}</span>
-                    <h3 className="portfolio-title">{project.title}</h3>
-                    <p className="portfolio-desc">{project.desc}</p>
-                  </div>
+                  {project.type === 'video' && <span className="media-pill">Video</span>}
                 </div>
-              );
-            })}
+                <div className="portfolio-info">
+                  <span className="portfolio-tag" style={{ color: project.color }}>{project.tag}</span>
+                  <h3 className="portfolio-title">{project.title}</h3>
+                  <p className="portfolio-desc">{project.desc}</p>
+                </div>
+              </div>
+            ))}
           </div>
         </section>
 
@@ -883,6 +900,39 @@ export default function App() {
         </section>
 
       </main>
+
+      {selectedProject && (
+        <div
+          className="portfolio-modal"
+          role="dialog"
+          aria-modal="true"
+          aria-label={selectedProject.title}
+          onClick={() => setSelectedProject(null)}
+        >
+          <div className="portfolio-modal-panel" onClick={(e) => e.stopPropagation()}>
+            <button
+              className="modal-close"
+              type="button"
+              aria-label="Close preview"
+              onClick={() => setSelectedProject(null)}
+            >
+              <Icons.Close />
+            </button>
+            <div className="portfolio-modal-media">
+              {selectedProject.type === 'video' ? (
+                <video src={selectedProject.src} controls autoPlay playsInline />
+              ) : (
+                <img src={selectedProject.src} alt={selectedProject.title} />
+              )}
+            </div>
+            <div className="portfolio-modal-info">
+              <span className="portfolio-tag" style={{ color: selectedProject.color }}>{selectedProject.tag}</span>
+              <h3>{selectedProject.title}</h3>
+              <p>{selectedProject.desc}</p>
+            </div>
+          </div>
+        </div>
+      )}
 
       {/* FOOTER */}
       <footer className="footer">
